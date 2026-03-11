@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="ToDo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="input_container">
+
+        <h1><span>D</span>O IT.</h1>
+        <p>Complete the task you have assigned yourself ✨</p>
+
+        <div class="input_row">
+            <input type="text" id="task_input" placeholder="Add a task.....type enter">
+            <select name="Priority" id="priority_options">
+                <option value="basic" id="basic" selected>Basic</option>
+                <option value="medium" id="medium">Medium</option>
+                <option value="high" id="high">High</option>
+            </select>
+            <button class="addBtn">Add</button>
+        </div>
+
+    </div>
+
+    <div class="filter_container">
+        <button class="filter_button active all">All</button>
+        <button class="filter_button uncompleted">Active</button>
+        <button class="filter_button completed">Completed</button>
+        <button class="filter_button high">High</button>
+        <button class="filter_button medium">Medium</button>
+        <button class="filter_button basic">Basic</button>
+    </div>
+
+    <div class="task_container">
+        <ul>
+
+        </ul>
+    </div>
+
+    <script src="ToDo.js"></script>
+</body>
+</html>

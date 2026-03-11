@@ -1,0 +1,192 @@
+body{
+    background-color : rgb(17, 17, 17);
+    color : white;
+    display : flex;
+    flex-direction : column;
+    align-items : center;
+    margin : auto;
+    padding : 0;
+    margin-top : 20px;
+}
+h1{
+    font-family : 'Bebas Neue','sans-serif';
+    font-size : 7rem;
+    font-weight : 700;
+    letter-spacing: 0.2rem;
+    margin : 0px;
+    padding-left : 5px;
+}
+h1 span{
+    color: #c8f135;
+}
+.input_container {
+    margin-top: 3vh;
+    padding: 0 1rem;
+    width: 100%;
+    max-width: 700px;
+}
+.input_container p{
+    margin : 0;
+    font-size : 0.9rem;
+    font-family : 'Open Sans', sans-serif;
+    color :rgb(191, 191, 191);
+    padding-left : 5px;
+}
+.input_row{
+    margin-top : 3vh;
+    display : flex;
+    flex-direction : row;
+    align-items : center;
+    gap : 0.5rem;
+    width : 100%;
+}
+#task_input{
+    background-color : rgb(33, 33, 33);
+    color : white;
+    width : 55%;
+    height : 3.2rem;
+    font-size : 1rem;
+    padding-left : 1rem;
+    border : 3px solid rgb(33, 33, 33);
+    border-radius : 1rem;
+    box-sizing: border-box;
+    min-width : 150px;
+}
+#task_input:focus {
+    outline: none;
+    border: 3px solid #c8f135;
+}
+#priority_options{
+    width : 6rem;
+    height : 3rem;
+    font-size : 1rem;
+    font-weight: bold;
+    border-radius : 1rem;
+    padding-left : 0.5rem;
+    cursor : pointer;
+    transition : transform 0.3s;
+}
+#priority_options:hover{
+    transform : scale(1.04);
+}
+.addBtn{
+    width : 5rem;
+    height : 3rem;
+    font-size : 1rem;
+    font-weight: bold;
+    border-radius : 1rem;
+    border : none;
+    cursor : pointer;
+    transition : border 0.3s , transform 0.3s;
+}
+.addBtn:hover{
+    border : 4px solid #c8f135;
+    transform : scale(1.04);
+}
+.addBtn:active{
+    opacity : 0.9;
+}
+
+.filter_container{
+    margin-top : 3vh;
+    display : flex;
+    flex-direction : row;
+    gap : 0.5rem;
+    margin-left : 0;
+    padding : 0 1rem;
+    max-width: 700px;
+    width : 100%;
+    flex-wrap : wrap;
+}
+.filter_button{
+    border : 2px solid black;
+    padding : 0.6rem 1rem;
+    background-color: #c8f135;
+    color: black;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 2em;
+    cursor: pointer;
+}
+.filter_button.active {
+    background-color : white;
+}
+
+/* The below section is for the js oriented styles!! */
+
+.task_container{
+    width : 100%;
+    max-width : 720px;
+}
+ul{
+    list-style-type: none;
+    padding-left : 10px;
+}
+.div_style{
+    background-color :rgb(33, 33, 33);
+    max-width : 70%;
+    min-width : 280px;
+    display :flex;
+    align-items : center;
+    padding : 1rem;
+    border-radius : 1rem;
+    margin-bottom : 3vh;
+    box-sizing: border-box;
+}
+.checkbox{
+    appearance : none;
+    width : 1.3rem;
+    height : 1.3rem;
+    background-color: rgb(27, 27, 27);
+    border : 2px solid rgb(41, 41, 41);
+    border-radius : 50%; 
+    cursor : pointer;
+    transition : all 0.3s ease;
+}
+.checkbox:hover{
+    border-color : #c8f135;
+}
+.checkbox:checked {
+    background-color: #c8f135;
+    border-color: #c8f135;
+    position: relative;
+}
+
+.checkbox:checked::after {
+    content: "✓";
+    color: black;
+    font-size: 0.9rem;
+    font-weight: bold;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -55%);
+}
+.span_style{
+    flex : 2;
+    margin-left : 1rem;
+    font-size : 1.1rem;
+    font-family: 'Open Sans', sans-serif;
+    align-self: center;
+    word-break: break-word;
+}
+.selectedPriority{
+    color : white;
+    border: none;
+    font-weight : bold;
+    border-radius: 0.5rem;
+    padding: 0.4rem 0.5rem;
+    margin-left : 1rem;
+}
+.delBtn_style{
+    flex : 0.2;
+    font-weight : bold;
+    align-self : center;
+    margin-left : 1rem;
+    background-color : white;
+    border : none;
+    color : red;
+    border-radius : 0.5rem;
+    padding : 0.4rem 0.5rem;
+    cursor : pointer;
+}
